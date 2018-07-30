@@ -1,11 +1,11 @@
 
 <div class="wikidoc">
-<p>SharpLightReporting involves two steps for report creation. First step is template creation and second step involves data model creation.&nbsp;</p>
+<p>SharpLightReporting involves two steps for report creation. The first step is template creation and the second step involves data model creation.&nbsp;</p>
 <p>&nbsp;</p>
 <p><em>Sample project could be downloaded from&nbsp;http://sharplightreporting.codeplex.com/downloads/get/848610 . Also, please change the referenced assembly in the sample project to the latest one. Easiest way is through Nuget.</em></p>
 <p><strong>TemplateCreation</strong></p>
-<p>To create a template, open any existing excel worksheet or create a new one. Add all the static data and formating into the spreadsheet and leave gap for dynamic data. Please keep in mind that the report engine parser flows downwards and then towards right
- this means it parses a row only once but each column is parsed for each and every row, parser flows to. &nbsp;In simple words report engine starts from the first cell of the row and moves towards right than it goes to next row and then again it moves towards
+<p>To create a template, open any existing excel worksheet or create a new one. Add all the static data and formatting into the spreadsheet and leave the gap for dynamic data. Please keep in mind that the report engine parser flows downwards and then towards the right.
+ This means it parses a row only once but each column is parsed for each and every row, parser flows to. &nbsp; In simple words report engine starts from the first cell of the row and moves towards the right then it goes to next row and then again it moves towards
  right.</p>
 <p>The tags that SharpLightReporting define are as follows:</p>
 <p>1)Report Tag(defines the bounds of the report).</p>
@@ -449,7 +449,9 @@ eg:<br>
 </tbody>
 </table>
 
-
+Understanding the program structure->
+This programming library(SharpLightReporting) reads the excel template and data model provided to it and generates the spreadsheet report using another program library called spreadsheetlight(used for reading, writing and modifying spreadsheet file). The generated report can be viewed by any spreadsheet viewer/application or developers may use unvell.Reogrid control in their applications to render the output to the end-user.
+SharpLightReporting is a reporting tool that handles above tags and understands report design, fetches and reads the data provided to it and fills out the report template. It also calls methods in the data model which might help a developer to control the flow of the data to the report.
 
 <p>*******************************************************************************************</p>
 <p><strong>DONATE USD 5 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</strong><a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=2AY3UKWS94SGN"><img src="https://www.paypal.com/en_US/i/btn/btn_donate_LG.gif" alt="Donate" width="80" height="21">
