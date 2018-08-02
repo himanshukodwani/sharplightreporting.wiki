@@ -2,7 +2,9 @@
 <div class="wikidoc">
 <p>SharpLightReporting involves two steps for report creation. The first step is template creation and the second step involves data model creation.&nbsp;</p>
 <p>&nbsp;</p>
-<p><em>Sample project could be downloaded from&nbsp;http://sharplightreporting.codeplex.com/downloads/get/848610 . Also, please change the referenced assembly in the sample project to the latest one. Easiest way is through Nuget.</em></p>
+<p><em>Sample project could be downloaded from&nbsp;
+https://github.com/himanshukodwani/sharplightreporting/blob/master/Sample.zip . 
+Also, please change the referenced assembly in the sample project to the latest one. Easiest way is through Nuget.</em></p>
 <p><strong>TemplateCreation</strong></p>
 <p>To create a template, open any existing excel worksheet or create a new one. Add all the static data and formatting into the spreadsheet and leave the gap for dynamic data. Please keep in mind that the report engine parser flows downwards and then towards the right.
  This means it parses a row only once but each column is parsed for each and every row, parser flows to. &nbsp; In simple words report engine starts from the first cell of the row and moves towards the right then it goes to next row and then again it moves towards
