@@ -1,6 +1,17 @@
 
 <div class="wikidoc">
 <p>SharpLightReporting involves two steps for report creation. The first step is template creation and the second step involves data model creation.&nbsp;</p>
+<p><strong>DONATE USD 5 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</strong><a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=2AY3UKWS94SGN"><img src="https://www.paypal.com/en_US/i/btn/btn_donate_LG.gif" alt="Donate" width="80" height="21">
+</a></p>
+<p><strong>DONATE USD 10 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</strong><a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=VUNNZYGHXUKQN"><img src="https://www.paypal.com/en_US/i/btn/btn_donate_LG.gif" alt="Donate" width="80" height="21">
+</a></p>
+<p><strong>DONATE USD 25 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</strong><a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=JWHHT228Z8L5Y"><img src="https://www.paypal.com/en_US/i/btn/btn_donate_LG.gif" alt="Donate" width="80" height="21">
+</a></p>
+<p><strong>DONATE USD 50 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</strong><a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=QAQBYL3T635E4"><img src="https://www.paypal.com/en_US/i/btn/btn_donate_LG.gif" alt="Donate" width="80" height="21">
+</a></p>
+<p><strong>DONATE USD 100 &nbsp; &nbsp; &nbsp; &nbsp;</strong><a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=M59N3RAYGTEFA"><img src="https://www.paypal.com/en_US/i/btn/btn_donate_LG.gif" alt="Donate" width="80" height="21">
+</a></p>
+</div><div class="ClearBoth"></div>
 <p>&nbsp;</p>
 <p><em>Sample project could be downloaded from&nbsp;
 https://github.com/himanshukodwani/sharplightreporting/blob/master/Sample.zip . 
