@@ -1,6 +1,6 @@
 
 <div class="wikidoc">
-<p>SharpLightReporting involves two steps for report creation. The **first step is template creation** and the **second step involves data model creation**.&nbsp;</p>
+<p>SharpLightReporting involves two steps for report creation. The <B>first step is template creation</B> and the <B>second step involves data model creation</B>.&nbsp;</p>
 <p><strong>DONATE USD 5 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</strong><a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=2AY3UKWS94SGN"><img src="https://www.paypal.com/en_US/i/btn/btn_donate_LG.gif" alt="Donate" width="80" height="21">
 </a></p>
 <p><strong>DONATE USD 10 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</strong><a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=VUNNZYGHXUKQN"><img src="https://www.paypal.com/en_US/i/btn/btn_donate_LG.gif" alt="Donate" width="80" height="21">
